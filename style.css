@@ -1,0 +1,146 @@
+/* Base styles */
+:root {
+    --primary-color: #8B4513;
+    --secondary-color: #F5DEB3;
+    --accent-color: #A52A2A;
+    --text-color: #333;
+    --light-color: #FFF8DC;
+    --spacing: 1rem;
+    --border-radius: 8px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light-color);
+    padding-bottom: 2rem;
+}
+
+/* Typography */
+h1, h2, h3 {
+    font-family: 'Times New Roman', serif;
+    color: var(--primary-color);
+    margin-bottom: var(--spacing);
+}
+
+h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    padding: 1rem 0;
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+h2 {
+    font-size: 1.8rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--secondary-color);
+    margin-top: 2rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* Layout */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+header {
+    background: linear-gradient(to bottom, rgba(139, 69, 19, 0.9), rgba(139, 69, 19, 0.7)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%23F5DEB3" width="100" height="100"/><path fill="%238B4513" opacity="0.2" d="M0 0h100L50 50L0 0z"/></svg>');
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.intro {
+    background-color: white;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+/* Recipe sections */
+.recipe-section {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+/* Ingredients and instructions */
+.ingredients-list, .instructions-list {
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.ingredients-list li, .instructions-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* Tips section */
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.tip-card {
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--accent-color);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+    color: var(--primary-color);
+    border-top: 1px solid var(--secondary-color);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .intro, .recipe-section {
+        padding: 1rem;
+    }
+    
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Decorative elements */
+.decoration {
+    text-align: center;
+    margin: 1.5rem 0;
+    color: var(--accent-color);
+    font-size: 1.5rem;
+}
